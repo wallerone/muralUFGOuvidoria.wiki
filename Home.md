@@ -1,0 +1,3 @@
+O projeto Mural UFG Ouvidoria é um aplicativo android que fornecerá aos envolvidos à Universidade Federal de Goiás uma forma mais prática e rápida de reportar problemas ou sugestões relacionadas a própria universidade. mais informações estão contidas no [termo de abertura](https://docs.google.com/document/d/1QRCIND2smExxbvt824jhtAs9EoltHI-9NfPzgaM2JMs/edit).
+
+* [Requisitos do software](https://docs.google.com/document/d/1lNpBTlfcPH2xniTWa884PYzEyANbd3O48cy5GMtD1Mc/edit)
